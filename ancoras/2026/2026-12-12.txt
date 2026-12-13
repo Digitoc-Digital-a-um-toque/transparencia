@@ -1,0 +1,9 @@
+DIGITOC — ANCORA DIARIA DO LIVRO DE EVIDENCIAS
+dia: 2026-12-12 (horario de Brasilia)
+registros: 2
+primeiro_id: 68
+ultimo_id: 69
+cadeia_ultimo_registro: 696a715a5d3271d673133131caec666919f60220058a24bb000e1e62b50318fe
+raiz_merkle_sha256: 566c5b19e809e451087d1822e2adcbeff53e8d59f77134e4b4f4ed1889e060eb
+folhas: chain_hash de cada registro, em ordem de id; no par impar o ultimo se repete; no = sha256(esquerda||direita)
+verificacao: https://digitoc.com.br/transparencia
